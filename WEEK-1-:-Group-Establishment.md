@@ -1,11 +1,11 @@
 Date: 28/07/2025 – 02/08/2025
 
 Work Done:
-Studied college club activities and analyzed the existing manual system.
+Group members were finalized and roles were discussed. Basic discussion was carried out regarding project expectations, semester guidelines, and evaluation criteria.
 
 Next Plan:
-To identify project requirements and users.
+To study different project ideas and finalize a suitable topic related to web-based systems.
 
 Guide Interaction:
-Guide explained project objectives and scope
+Guide explained semester project structure, documentation format, and importance of regular progress updates.
 
