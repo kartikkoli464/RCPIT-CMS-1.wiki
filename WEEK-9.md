@@ -6,5 +6,3 @@ Comprehensive testing of the College Club Management System was carried out. Uni
 
 Outcome:
 System tested successfully.
-
-https://github.com/kartikkoli464/RCPIT-CMS-1
