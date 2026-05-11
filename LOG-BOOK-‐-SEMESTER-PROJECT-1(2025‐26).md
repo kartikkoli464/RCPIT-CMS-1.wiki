@@ -1,6 +1,6 @@
                                                                 INDEX
 ***
-1.  Week 01: Group Establishment (28/07/25-02/08/25)
+1.  Week 01: Introduction (28/07/25-02/08/25)
 2.  Week 02: Topic Selection (04/08/25-16/08/25)
 3.  Week 03: Requirement Analysis and System Overview (18/08/25-23/08/25)
 4.  Week 04: System Architecture Design (28/08/25-02/09/25)
